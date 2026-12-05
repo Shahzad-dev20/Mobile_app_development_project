@@ -1,72 +1,68 @@
 # CampusNest 🎓
 
-**CampusNest** is a modern, elegant Android mobile application built with **Java** and **Material Design Components**. Designed with a warm cream (`#F3F2EF`) and near-black (`#0E0D0B`) aesthetic with gold (`#E9B949`) accents, custom typography (**Instrument Serif** & **Poppins**), pill buttons, and cascading slide-up lists, CampusNest serves as a complete campus companion for students.
+**CampusNest** is a native Android campus management application built with **Java** and **Material Design Components**. It provides students with a centralized platform to manage academic schedules, course materials, assignments, university notices, and direct communications, featuring local JSON persistence, multi-user authentication, dark/light theme switching, and bilingual localization (English and Urdu).
 
 ---
 
-## 🌟 Key Features
+## 🚀 Core Functionality & Modules
 
-### 🎨 Editorial UI & Premium Aesthetics
-- **Custom Typography**: Serif headlines rendered in **Instrument Serif** paired with clean **Poppins** body font (`regular`, `medium`, `semibold`).
-- **Warm Cream & Near-Black Palette**: Custom color palette supporting automatic Light (`#F3F2EF`) and Dark (`#0E0D0B`) themes.
-- **Pill Buttons & Sand Chips**: Rounded Material 3 buttons (`28dp` corner radius) and sand-tinted metadata chips.
-- **App Logo**: Custom `logo.jpg` asset displayed across login and profile screens.
+### 1. Authentication & Session Management
+- **Multi-User Authentication**: Secure sign-in using email/username and password.
+- **Account Registration**: Form validation covering required fields, email format validation, password minimum length, and duplicate email prevention.
+- **Password Recovery**: Flow for verifying registered emails and resetting account passwords.
+- **Persistent Sessions**: Automatic session management (`UserStore`) preserving active login state across app restarts.
 
-### 🎬 Fluid Animations
-- **Cascading Dashboard Rise**: The **Up next** card slides up smoothly with decelerated physics, followed sequentially by all 6 module cards.
-- **List Item Slide-Up**: `RecyclerView` layouts use `layout_slide_up` animations when rendering module items.
+### 2. Student Dashboard
+- **Time-Aware Greeting**: Automatically displays dynamic morning, afternoon, or evening greetings personalized with the user's name.
+- **"Up Next" Schedule Widget**: Highlights the immediate upcoming lecture (*Machine Learning Lecture*), room assignment (*Block B, Room 204*), and time remaining.
+- **Live Module Counters**: Real-time item counters for all 5 campus modules that update automatically upon returning to the dashboard.
 
-### 🔐 Auth & Session Persistence
-- **Direct Login / Session Routing**: App launches directly into `LoginActivity` (or bypasses to `DashboardActivity` instantly if already signed in).
-- **Persistent User Accounts**: Multi-user registration, login validation, and password recovery using JSON-serialized `SharedPreferences` (`UserStore`).
+### 3. Interactive Campus Modules (Courses, Schedule, Assignments, Messages, Notices)
+Each module provides full CRUD capabilities backed by local persistence (`DataStore` via `SharedPreferences` and JSON serialization):
+- **Dynamic RecyclerView Lists**: Clean card-based layout (`ItemAdapter`) displaying title, description, and metadata/tags.
+- **Item Creation**: Floating Action Button (**+**) triggering a validated input dialog (`MaterialAlertDialog`) to add new entries.
+- **Swipe-to-Delete with Undo**: `ItemTouchHelper` integration allowing left/right swipe removal with a `Snackbar` **Undo** recovery option.
 
-### 📊 Dashboard & "Up Next" Lecture Card
-- **Personalized Greeting**: Dynamic time-of-day greeting (*Good morning*, *Good afternoon*, *Good evening*).
-- **Up Next Lecture Card**: Displays the upcoming lecture (*Machine Learning Lecture*), room tag, time remaining, and instant schedule launch.
-- **Live Counters**: Dynamic item count indicators on all module cards.
-
-### 📚 5 Fully Interactive Campus Modules
-Modules for **Courses**, **Schedule**, **Assignments**, **Messages**, and **Notices** feature:
-- **Interactive List View**: Custom `ItemAdapter` with Instrument Serif titles and chip tags.
-- **Pre-seeded & Custom Data**: JSON-backed local storage (`DataStore`) in `SharedPreferences`.
-- **Add Items**: Floating Action Button (**+**) launching a validated `MaterialAlertDialog`.
-- **Swipe-to-Delete with Undo**: `ItemTouchHelper` left/right swipe with a `Snackbar` **Undo** action.
-
-### 🌐 Bilingual Localization (English & Urdu)
-- Top action bar buttons for one-tap Dark Mode toggling (Sun/Moon) and Language selection (Globe icon with English and Urdu `values-ur` strings) with RTL layout mirroring.
+### 4. App Preferences & Localization
+- **Theme Toggling**: One-tap switching between Light and Dark modes (`AppCompatDelegate`).
+- **Bilingual Localization**: Instant switching between English and Urdu (`values-ur`) with full Right-To-Left (RTL) support using the Android App Locales API.
 
 ---
 
-## 🛠 Tech Stack & Dependencies
+## 🛠️ Technical Architecture & Tech Stack
 
-- **Language**: Java 11
-- **UI Framework**: Android XML Views & Material Design (`com.google.android.material:material:1.14.0`)
-- **Typography**: Instrument Serif, Poppins (`regular`, `medium`, `semibold`)
-- **Animations**: Layout Animations, ValueAnimators & Decelerate Interpolators
-- **Layout Managers**: ConstraintLayout, CoordinatorLayout, LinearLayout, ScrollView, GridLayout
-- **Components**: RecyclerView, MaterialCardView, FloatingActionButton, TextInputLayout, TextInputEditText, MaterialAlertDialog, Snackbar, ItemTouchHelper
-- **Persistence**: SharedPreferences (JSON Serialization via `JSONArray` / `JSONObject`)
-- **Localization**: Android App Locales API (`AppCompatDelegate`, `values/strings.xml`, `values-ur/strings.xml`)
+- **Programming Language**: Java 11
+- **UI Framework**: Android XML Views & Material Components (`com.google.android.material:material:1.14.0`)
+- **Layout Management**: ConstraintLayout, CoordinatorLayout, LinearLayout, ScrollView, GridLayout
+- **List Components**: RecyclerView, ItemTouchHelper, MaterialCardView, FloatingActionButton
+- **Data Persistence**: Local JSON serialization (`JSONArray`, `JSONObject`) stored via `SharedPreferences`
+- **Localization**: Android App Locales API (`AppCompatDelegate.setApplicationLocales`)
+- **Animations**: Layout animations and property animators for smooth UI transitions
+- **Minimum SDK**: API 24 (Android 7.0)
+- **Target SDK**: API 37
 - **Build System**: Gradle 9.4+ / Android Gradle Plugin 9.4.1
 
 ---
 
 ## 🔑 Demo Credentials
 
+To test the application immediately without creating a new account:
 - **Email**: `student@campusnest.com`
 - **Password**: `123456`
 
 ---
 
-## 🚀 Getting Started & Building
+## 📦 Getting Started & Building
 
-1. **Clone the repository**:
+1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/Shahzad-dev20/Android-App.git
+   git clone https://github.com/Shahzad-dev20/Mobile_app_development_project.git
    ```
 2. **Open in Android Studio**:
-   Open Android Studio and select the `CampusNest` directory.
-3. **Build & Run**:
+   Launch Android Studio and open the `CampusNest` directory.
+3. **Build and Run**:
+   Sync Gradle and click **Run ▶** to deploy the app to an emulator or connected physical device (API 24+).
+   Alternatively, build via terminal:
    ```bash
    ./gradlew assembleDebug
    ```
