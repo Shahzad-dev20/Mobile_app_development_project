@@ -2,6 +2,11 @@
 
 Welcome to **Dayora**, a native Android application built for task management, note-taking, and focus sessions, developed as part of the Mobile App Development project.
 
+## 👤 Author & Developer
+
+- **Developer**: [Shahzad-dev20](https://github.com/Shahzad-dev20)
+- **Repository**: [Mobile_app_development_project](https://github.com/Shahzad-dev20/Mobile_app_development_project)
+
 ## 📱 About Dayora
 
 Dayora is a feature-rich, local-first Android productivity app built with Java, XML layouts, and SQLite. It provides a clean, modern Material Design interface to help users manage their daily tasks, notes, and productivity tracking entirely on-device with high security and privacy.
