@@ -4,7 +4,7 @@ Welcome to **Dayora**, a native Android application built for task management, n
 
 ## 👤 Author & Developer
 
-- **Developer**: [Shahzad-dev20](https://github.com/Shahzad-dev20)
+- **Developer**: Ahmed Shahzad
 - **Repository**: [Mobile_app_development_project](https://github.com/Shahzad-dev20/Mobile_app_development_project)
 
 ## 📱 About Dayora
