@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Dayora" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#6558D3</item>
+        <item name="colorSecondary">#28A88A</item>
+        <item name="android:statusBarColor">#F7F7FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

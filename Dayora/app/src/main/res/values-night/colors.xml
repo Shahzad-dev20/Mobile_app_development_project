@@ -1,0 +1,9 @@
+<resources>
+    <color name="dayora_primary">#AFA7FF</color>
+    <color name="dayora_accent">#5FD4B5</color>
+    <color name="dayora_background">#101118</color>
+    <color name="dayora_surface">#1B1C27</color>
+    <color name="dayora_ink">#F3F2FC</color>
+    <color name="dayora_muted">#B5B3C7</color>
+    <color name="dayora_line">#343442</color>
+</resources>

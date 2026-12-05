@@ -1,0 +1,16 @@
+﻿*.apk
+*.apks
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+local.properties
+*.log
+.navigation/
+captures/
+.idea/
+*.iml
+.gradle

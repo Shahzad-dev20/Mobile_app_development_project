@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="12dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="My tasks" android:textColor="@color/dayora_ink" android:textSize="26sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Keep your day moving, one step at a time." android:textColor="@color/dayora_muted" android:layout_marginTop="4dp" />
+    <EditText android:id="@+id/task_search" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="16dp" android:hint="Search tasks" android:singleLine="true" android:paddingHorizontal="14dp" android:background="@drawable/input_background" />
+    <Spinner android:id="@+id/task_filter" android:layout_width="match_parent" android:layout_height="48dp" android:entries="@array/task_filters" android:layout_marginTop="8dp" />
+    <Button android:id="@+id/add_task" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="8dp" android:text="＋  Add task" android:textAllCaps="false" android:backgroundTint="@color/dayora_primary" />
+    <TextView android:id="@+id/empty_tasks" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="No tasks here yet. Add one to get started." android:textColor="@color/dayora_muted" android:padding="28dp" android:visibility="gone" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:id="@+id/task_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="20dp" />
+    </ScrollView>
+</LinearLayout>
