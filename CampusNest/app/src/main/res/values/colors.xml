@@ -1,0 +1,14 @@
+<resources>
+    <color name="primary">#0E0D0B</color>
+    <color name="primary_dark">#0E0D0B</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent">#E9B949</color>
+    <color name="background">#F3F2EF</color>
+    <color name="surface">#FBFAF8</color>
+    <color name="text_primary">#111110</color>
+    <color name="text_secondary">#6F6D68</color>
+    <color name="stroke">#E4E2DB</color>
+    <color name="sand">#E7E5DD</color>
+    <color name="icon_bg">#E7E5DD</color>
+    <bool name="light_status">true</bool>
+</resources>
